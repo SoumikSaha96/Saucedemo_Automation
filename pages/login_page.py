@@ -1,4 +1,3 @@
-"""Page object for the SauceDemo login page."""
 
 from playwright.sync_api import Page
 
